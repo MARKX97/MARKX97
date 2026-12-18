@@ -10,6 +10,8 @@ I'm Mark — a developer who's built web apps, WeChat Mini Programs, and H5 page
 
 🤖 **[AI Software Planning Agent](https://github.com/MARKX97/ai-software-planning-agent)** — Turns rough ideas into structured software specs with AI. `LangGraph` `RAG`
 
+🧠 **[personal-agent](https://github.com/MARKX97/personal-agent)** — A chat-based knowledge base over my notes: hybrid retrieval, cited answers, and streaming replies. `React` `FastAPI` `LangGraph`
+
 🧩 **Agent Skills** — My personal Codex skills, version-controlled. `Python`
 
 🏍️ **Moto Diary** — A WeChat Mini Program for logging motorcycle rides. `Vue 3` `Node.js`
